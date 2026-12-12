@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "5f3a112fb9786819b789249d070b31e379801774c7eccbc9bd908593ecb83b83",
+  "bench": "homology",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.175.0",
+    "context": "none",
+    "development_id": "20261212T125138179700_homology_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "85afacbe1664fef248f2da72de0c13a94bf044943a97e965fe7837e3e7f4ee21",
+    "mode": "agent",
+    "model": "gpt-6.2-sol",
+    "prompt_sha256": "8ce6a6b77748924e22ace725e82a03cf0ccb79bf230b0a5155ce8099640e8eaa",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "TrellisRay"
+}
